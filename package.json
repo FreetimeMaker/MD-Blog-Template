@@ -29,7 +29,7 @@
   },
   "homepage": "https://github.com/FreetimeMaker/MDXpress-Blog-CNP-But-Better#readme",
   "dependencies": {
-    "dompurify": "^3.4.18",
+    "dompurify": "^3.5.0",
     "marked": "^18.2.1"
   },
   "devDependencies": {
