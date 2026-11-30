@@ -6,9 +6,11 @@ A static Markdown blog based on [MD-Blog](https://github.com/FreetimeMaker/MD-Bl
 
 - Markdown rendered with Marked; post HTML sanitized with DOMPurify. Both libraries are bundled locally rather than loaded from a CDN.
 - Title-based URLs, compatible filename-slug links and legacy query/API paths.
-- Case-insensitive category AND filtering, newest-first publication order, and localized Discord timestamps, including relative times refreshed every 30 seconds.
+- Case-insensitive category AND filtering with alphabetically sorted category titles and tags, newest-first publication order, and localized Discord timestamps, including relative times refreshed every 30 seconds.
 - Persistent light/dark theme, responsive styles and updated icon navigation.
 - Static output with a GitHub Pages workflow and automated rendering, routing and security tests.
+- Content-hashed blog script URLs so deployments load the current script rather than a stale cached version.
+- Shared Prettier configuration and a Lefthook pre-commit formatting job. Run `npx lefthook install` to enable the hook locally.
 
 ## Local development
 
